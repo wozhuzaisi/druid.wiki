@@ -1,4 +1,5 @@
-主要参考： [https://leehao.me/Spring-Boot-Druid-使用教程/](https://leehao.me/Spring-Boot-Druid-使用教程/)
+主要参考： [https://leehao.me/Spring-Boot-Druid-使用教程/](https://leehao.me/Spring-Boot-Druid-使用教程/) 
+
 Durid是 阿里巴巴开源的一个 数据库连接池的管理组件，可以很好地集成到Srping Boot里。
 
 使用步骤如下：
@@ -10,17 +11,14 @@ Durid是 阿里巴巴开源的一个 数据库连接池的管理组件，可以�
 使用的 WebStatFilter采集 web-jdbc关联监控的数据
 
 【pom.xml】
-`
-<dependency>
+`<dependency>
 	<groupId>com.alibaba</groupId>
 	<artifactId>druid-spring-boot-starter</artifactId>
 	<version>1.2.4</version>
-</dependency>
-`
+</dependency>`
 
 【application.yml】
-`
-server:
+`server:
   port: 6080
 
 spring:
@@ -56,6 +54,5 @@ logging:
     me:
       leehao:
         mybatisdemo:
-          mapper : debug
-`
+          mapper : debug`
 
